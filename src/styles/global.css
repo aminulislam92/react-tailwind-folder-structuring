@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+@theme {
+  --color-primary: #e58411;
+  --color-secondary: #1e1e1e;
+  --color-secondary-bg: #979797;
+  --font-poppins: Poppins, sans-serif;
+}
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    @apply font-poppins;
+  }
+}
